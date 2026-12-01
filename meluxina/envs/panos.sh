@@ -40,6 +40,7 @@ micromamba install \
   'inspectds' \
   'ipython' \
   'jq' \
+  'lazygit' \
   'lftp' \
   'libabseil' \
   'libgdal-hdf5' \
