@@ -64,7 +64,7 @@ micromamba install \
   'poethepoet' \
   'poetry' \
   'pynvim' \
-  'python=3.13.*' \
+  'python=3.14.*' \
   'ripgrep' \
   'rsync' \
   'ruff' \
