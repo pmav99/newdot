@@ -36,6 +36,7 @@ micromamba install \
   'gh' \
   'git' \
   'git-delta' \
+  'herdr' \
   'imagemagick' \
   'inspectds' \
   'ipython' \
