@@ -373,14 +373,22 @@ disable_benchmarking() {
 
 if [ -x "$(command -v claude)" ]; then
   export CLAUDE_CODE_DISABLE_1M_CONTEXT=1
-  alias opus='claude --model opus --effort xhigh'
-  alias sonnet='claude --model sonnet --effort medium'
+  alias cc_opus='claude --model opus --effort high'
+  alias cc_sonnet='claude --model sonnet --effort xhigh'
 fi
 
 
 if [ -x "$(command -v pi)" ]; then
-  alias astra='pi --model openai-codex/astra'
-  alias sol='pi --model openai-codex/sol'
+  alias astra='pi --model openai-codex/astra --thinking medium'
+  alias astra-xhigh='pi --model openai-codex/astra --thinking xhigh'
+  alias sol='pi --model openai-codex/sol --thinking xhigh'
   alias terra='pi --model openai-codex/terra'
   alias luna='pi --model openai-codex/luna'
+  #
+  alias flash='pi --model deepseek/deepseek-flash --thinking low'
+  #
+  alias opus='pi --model anthropic/opus --thinking medium'
+  alias opus-xhigh='pi --model anthropic/opus --thinking xhigh'
+  alias sonnet='pi --model anthropic/sonnet --thinking xhigh'
+  alias haiku='pi --model anthropic/haiku'
 fi
