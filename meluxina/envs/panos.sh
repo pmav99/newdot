@@ -60,6 +60,7 @@ micromamba install \
   'oh-my-posh' \
   'parallel' \
   'pipx' \
+  'pixi' \
   'pi-coding-agent' \
   'poethepoet' \
   'poetry' \
