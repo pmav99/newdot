@@ -5,7 +5,9 @@ After=graphical-session.target
 
 [Service]
 PassEnvironment=IPYTHONDIR
-ExecStart=/usr/bin/kitty --start-as fullscreen jupyter console
+ExecStart=/usr/bin/kitty jupyter console \
+    --ZMQTerminalInteractiveShell.editing_mode=vi \
+    --ZMQTerminalInteractiveShell.highlighting_style=night-owl
 
 [Install]
 WantedBy=default.target
