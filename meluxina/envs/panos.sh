@@ -36,6 +36,7 @@ micromamba install \
   'gh' \
   'git' \
   'git-delta' \
+  'gocryptfs' \
   'herdr' \
   'imagemagick' \
   'inspectds' \
